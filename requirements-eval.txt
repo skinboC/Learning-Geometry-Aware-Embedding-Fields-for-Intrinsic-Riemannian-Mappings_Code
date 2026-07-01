@@ -1,0 +1,6 @@
+-r requirements.txt
+pandas==2.2.2
+openpyxl==3.1.5
+rtree>=1.0
+pymeshlab==2023.12.post3
+polyscope==2.6.1

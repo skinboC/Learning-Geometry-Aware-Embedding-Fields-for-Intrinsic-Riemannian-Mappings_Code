@@ -1,0 +1,10 @@
+torch==2.6.0
+torchvision==0.21.0
+pytorch-lightning>=2.5.1,<2.6
+ocnn==2.3.1
+numpy==1.26.4
+scipy>=1.11,<1.18
+trimesh==4.6.5
+potpourri3d==1.2.1
+matplotlib==3.9.2
+tqdm>=4.66

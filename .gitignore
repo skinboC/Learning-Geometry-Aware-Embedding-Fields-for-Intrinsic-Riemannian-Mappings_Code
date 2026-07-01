@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.pytest_cache/
+data/
+out/
+texture_exports/
+*.pt
+*.pth
+*.ckpt
+*.obj
+*.ply
+imgui.ini
+.polyscope.ini
+evaluation/shapenet_filter_result.txt
